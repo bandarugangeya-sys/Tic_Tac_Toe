@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class prasad {
+public class Tic_Tac_Toe {
 
     static String[] board;
     static String turn;
